@@ -1,0 +1,8 @@
+.dockerignore
+__pycache__
+*.pyc
+.pytest_cache
+.env
+.git
+node_modules
+.DS_Store

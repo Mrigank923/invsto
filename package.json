@@ -1,0 +1,22 @@
+{
+  "name": "invsto",
+  "version": "1.0.0",
+  "description": "Stock trading analysis system with FastAPI and Prisma",
+  "main": "index.js",
+  "scripts": {
+    "dev": "prisma studio",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "db:seed": "ts-node seed.ts"
+  },
+  "keywords": ["trading", "stock", "analysis"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@prisma/cli": "^5.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.0.0"
+  }
+}
